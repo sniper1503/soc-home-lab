@@ -1,0 +1,6 @@
+timestamp,event_id,source,user,host
+2026-12-19T10:00:01Z,4625,10.0.0.50,training-user,WIN-LAB
+2026-12-19T10:00:04Z,4625,10.0.0.50,training-user,WIN-LAB
+2026-12-19T10:00:07Z,4625,10.0.0.50,training-user,WIN-LAB
+2026-12-19T10:20:00Z,4625,10.0.0.20,training-user,WIN-LAB
+2026-12-19T10:25:00Z,4624,10.0.0.20,training-user,WIN-LAB
